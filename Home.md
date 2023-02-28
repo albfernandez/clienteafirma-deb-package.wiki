@@ -1,4 +1,3 @@
-Welcome to the clienteafirma-deb-package wiki!
 
 
 Lista de páginas de prueba de autofirma de distintas administraciones
